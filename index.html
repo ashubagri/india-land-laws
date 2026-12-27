@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Land Rules &amp; Regulations of India</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --ink: #182026;
+      --muted: #52606d;
+      --accent: #1b5e4a;
+      --accent-soft: #e6f2ed;
+      --border: #d9e2ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 0.5rem; }
+    header h1 { margin: 0 0 0.5rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    header p { margin: 0; opacity: 0.92; max-width: 72ch; }
+    main { padding: 1.75rem 1.25rem 3rem; }
+    .toolbar {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+    input[type="search"], select {
+      padding: 0.65rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+    input[type="search"] { flex: 1 1 260px; }
+    .section-title {
+      margin: 2rem 0 0.9rem;
+      font-size: 1.25rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    h3 { margin: 0.15rem 0 0.45rem; font-size: 1.05rem; }
+    .muted { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    .checklist {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-top: 0.75rem;
+    }
+    .check-item {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .check-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .check-item input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 1.05rem;
+      height: 1.05rem;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .check-item.done strong,
+    .check-item.done .muted {
+      text-decoration: line-through;
+      opacity: 0.65;
+    }
+    .progress {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Land Rules &amp; Regulations of India</h1>
+      <p>Land governance in India is split between central laws (property transfer, registration, and acquisition) and state-specific laws (land revenue, agricultural ceilings, and zoning). Because land is primarily a State List subject under the Indian Constitution, exact rules vary by state and whether the land is urban or agricultural.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search laws, RERA, stamp duty, mutation, CLU..." aria-label="Search topics" />
+      <select id="cat" aria-label="Filter by category">
+        <option value="all">All sections</option>
+        <option value="central">1. Core Central Laws</option>
+        <option value="state">2. State-Level Regulations</option>
+      </select>
+    </div>
+
+    <div id="content"></div>
+
+    <h2 class="section-title">3. Essential Legal Checks Before Buying Land</h2>
+    <div class="checklist">
+      <div class="progress" id="progress">0 of 3 checks completed</div>
+      <label class="check-item">
+        <input type="checkbox" data-check />
+        <div>
+          <strong>Title &amp; Encumbrance Verification</strong>
+          <p class="muted">Trace the chain of title deeds for at least 30 years and obtain an Encumbrance Certificate (EC) to ensure the land has no unpaid loans, court attachments, or third-party claims.</p>
+        </div>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" data-check />
+        <div>
+          <strong>Local Authority &amp; RERA Approvals</strong>
+          <p class="muted">Verify that the layout plan is approved by the local urban development authority (such as JDA in Jaipur, DDA in Delhi, or BDA in Bengaluru) and registered under the state's RERA portal if it is part of a plotted colony.</p>
+        </div>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" data-check />
+        <div>
+          <strong>Physical Demarcation</strong>
+          <p class="muted">Cross-check the physical boundaries against the official village or survey map (Naksha / FMB) to rule out encroachments or disputes.</p>
+        </div>
+      </label>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Informational guide only — verify current state revenue portals and consult a local property advocate before any transaction. Hosted on GitHub Pages.
+    </div>
+  </footer>
+
+  <script>
+    const ITEMS = [
+      {
+        title: "Transfer of Property Act, 1882",
+        cat: "central",
+        label: "Central Law",
+        summary: "Governs how immovable property is sold, leased, mortgaged, gifted, or exchanged between living persons."
+      },
+      {
+        title: "Registration Act, 1908",
+        cat: "central",
+        label: "Central Law",
+        summary: "Mandates the compulsory registration of property sale deeds, gift deeds, and leases exceeding 11 months with the Sub-Registrar to establish legal validity and prevent fraud."
+      },
+      {
+        title: "Indian Stamp Act, 1899",
+        cat: "central",
+        label: "Central Law",
+        summary: "Regulates the payment of stamp duty on property transactions, though exact duty rates are set and collected by individual state governments."
+      },
+      {
+        title: "Real Estate (Regulation and Development) Act, 2016 (RERA)",
+        cat: "central",
+        label: "Central Law",
+        summary: "Protects buyers of plotted developments and residential or commercial projects by requiring developers to register projects, maintain escrow accounts, and adhere to delivery timelines."
+      },
+      {
+        title: "LARR Act, 2013 (Land Acquisition)",
+        cat: "central",
+        label: "Central Law",
+        summary: "Governs how the government acquires private land for public purposes, mandating Social Impact Assessments, landowner consent (70% for PPP projects, 80% for private projects), and compensation up to 2–4 times the market value."
+      },
+      {
+        title: "Succession Laws",
+        cat: "central",
+        label: "Central Law",
+        summary: "Inheritance of land is governed by personal laws, primarily the Hindu Succession Act, 1956, Indian Succession Act, 1925, and Muslim Personal Law (Shariat) Application Act, 1937."
+      },
+      {
+        title: "Land Classification & Conversion (CLU / NA)",
+        cat: "state",
+        label: "State & Land Use",
+        summary: "Land is categorized into Agricultural, Residential, Commercial, Industrial, or Forest/Eco-sensitive zones. Building on farmland requires formal Change of Land Use (CLU) or Non-Agricultural (NA) conversion approval."
+      },
+      {
+        title: "Agricultural Land Purchase Restrictions",
+        cat: "state",
+        label: "State & Land Use",
+        summary: "Several states restrict who can buy farmland. Himachal Pradesh, Uttarakhand, and parts of the North-East restrict out-of-state buyers, while Karnataka and Maharashtra impose eligibility or ceiling rules."
+      },
+      {
+        title: "Land Ceiling Acts",
+        cat: "state",
+        label: "State & Land Use",
+        summary: "States enforce strict limits on the maximum area of agricultural land an individual or family can hold to prevent land concentration."
+      },
+      {
+        title: "Mutation (Dakhil-Kharij) & Land Records",
+        cat: "state",
+        label: "State & Land Use",
+        summary: "After registering a sale deed, apply for mutation with the local Tehsildar or municipal body so revenue records (Jamabandi, Khatauni, or 7/12 extract) reflect the new owner's name."
+      }
+    ];
+
+    const contentEl = document.getElementById("content");
+    const qEl = document.getElementById("q");
+    const catEl = document.getElementById("cat");
+
+    function renderCards(list) {
+      return `<div class="grid">${list.map(i => `
+        <article>
+          <span class="tag">${i.label}</span>
+          <h3>${i.title}</h3>
+          <p class="muted">${i.summary}</p>
+        </article>
+      `).join("")}</div>`;
+    }
+
+    function render() {
+      const q = qEl.value.trim().toLowerCase();
+      const cat = catEl.value;
+      const filtered = ITEMS.filter(i => {
+        const matchCat = cat === "all" || i.cat === cat;
+        const matchQ = !q || (i.title + " " + i.summary).toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      if (!filtered.length) {
+        contentEl.innerHTML = `<p class="muted">No matching laws or regulations found.</p>`;
+        return;
+      }
+
+      const central = filtered.filter(i => i.cat === "central");
+      const state = filtered.filter(i => i.cat === "state");
+      let html = "";
+      if (central.length) html += `<h2 class="section-title">1. Core Central Laws (Applicable Nationwide)</h2>` + renderCards(central);
+      if (state.length) html += `<h2 class="section-title">2. State-Level Regulations &amp; Land Use</h2>` + renderCards(state);
+      contentEl.innerHTML = html;
+    }
+
+    qEl.addEventListener("input", render);
+    catEl.addEventListener("change", render);
+    render();
+
+    const boxes = document.querySelectorAll("[data-check]");
+    const progressEl = document.getElementById("progress");
+    boxes.forEach(box => {
+      box.addEventListener("change", () => {
+        box.closest(".check-item").classList.toggle("done", box.checked);
+        const done = [...boxes].filter(b => b.checked).length;
+        progressEl.textContent = `${done} of ${boxes.length} checks completed`;
+      });
+    });
+  </script>
+</body>
+</html>
